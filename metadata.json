@@ -1,0 +1,5 @@
+{
+  "name": "NFC Postcard Collector",
+  "description": "A magical experience to collect and edit postcards via NFC tags.",
+  "requestFramePermissions": []
+}
